@@ -1,0 +1,4 @@
+Category,Images,Original_MSE_AUROC,Top1_AUROC,Standard_Aug_AUROC
+vial,140,0.4155,0.4835,0.3546
+wallplugs,150,0.4956,0.5122,0.5030
+fruit_jelly,80,0.7533,0.7683,0.6042

@@ -1,0 +1,25 @@
+{
+  "categories": [
+    "fruit_jelly",
+    "vial",
+    "wallplugs"
+  ],
+  "new_outputs": [
+    "split_manifest.csv",
+    "baseline_comparison.csv",
+    "scoring_ablation.csv",
+    "synthetic_brightness.csv",
+    "bootstrap_confidence_intervals.csv",
+    "mask_availability.csv",
+    "error_analysis_fruit_jelly.png",
+    "error_analysis_vial.png",
+    "error_analysis_wallplugs.png"
+  ],
+  "limitations": [
+    "Synthetic brightness is not official lighting-condition evaluation.",
+    "Three scoring fractions are scoring-rule ablations, not multiple independent training experiments.",
+    "Bootstrap confidence intervals do not quantify training-seed variability.",
+    "Pixel-level metrics require verified ground-truth mask correspondence.",
+    "GAN/FID reproducibility not evaluated by this CNN-focused notebook."
+  ]
+}

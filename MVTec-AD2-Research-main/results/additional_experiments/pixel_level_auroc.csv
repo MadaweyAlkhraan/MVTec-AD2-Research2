@@ -1,0 +1,4 @@
+Category,GoodImages,BadImages,Pixel_AUROC
+fruit_jelly,20,60,0.952
+vial,35,105,0.7638
+wallplugs,60,90,0.7246

@@ -1,0 +1,16 @@
+Category,Split,Image_Count
+fruit_jelly,test_private,255
+fruit_jelly,test_private_mixed,255
+fruit_jelly,test_public,140
+fruit_jelly,train,263
+fruit_jelly,validation,37
+vial,test_private,276
+vial,test_private_mixed,276
+vial,test_public,245
+vial,train,291
+vial,validation,41
+wallplugs,test_private,232
+wallplugs,test_private_mixed,232
+wallplugs,test_public,240
+wallplugs,train,293
+wallplugs,validation,33

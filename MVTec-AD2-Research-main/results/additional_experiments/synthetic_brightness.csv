@@ -1,0 +1,10 @@
+Category,BrightnessMultiplier,TestImages,MSE_AUROC
+fruit_jelly,0.75,80,0.7975
+fruit_jelly,1.0,80,0.7542
+fruit_jelly,1.25,80,0.4683
+vial,0.75,140,0.461
+vial,1.0,140,0.4327
+vial,1.25,140,0.4525
+wallplugs,0.75,150,0.4911
+wallplugs,1.0,150,0.4996
+wallplugs,1.25,150,0.528

@@ -1,0 +1,4 @@
+Category,GroundTruthImages,AnomalousTestImages,MaskFolderExists,SampleMaskNames
+fruit_jelly,60,60,True,"000_overexposed_mask.png, 000_regular_mask.png, 000_shift_1_mask.png"
+vial,105,105,True,"000_overexposed_mask.png, 000_regular_mask.png, 000_shift_1_mask.png"
+wallplugs,90,90,True,"000_overexposed_mask.png, 000_regular_mask.png, 000_shift_1_mask.png"

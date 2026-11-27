@@ -1,0 +1,20 @@
+
+# Original dataset
+data/
+fid_data/
+
+# Temporary files
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.pth
+# Dataset images
+dataset/
+
+# Model checkpoints
+*.pth
+
+# Python temporary files
+__pycache__/
+.venv/
+.ipynb_checkpoints/

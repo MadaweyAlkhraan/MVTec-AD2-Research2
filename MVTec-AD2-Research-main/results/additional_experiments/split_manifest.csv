@@ -1,0 +1,4 @@
+Category,TrainNormal,TestGood,TestBad,TestTotal,Root
+fruit_jelly,263,20,60,80,c:\Users\madaw\Documents\MVTec-AD2-Research\dataset\fruit_jelly\fruit_jelly
+vial,291,35,105,140,c:\Users\madaw\Documents\MVTec-AD2-Research\dataset\vial\vial
+wallplugs,293,60,90,150,c:\Users\madaw\Documents\MVTec-AD2-Research\dataset\wallplugs\wallplugs

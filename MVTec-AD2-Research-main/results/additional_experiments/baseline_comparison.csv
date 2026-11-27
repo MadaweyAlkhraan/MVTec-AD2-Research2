@@ -1,0 +1,7 @@
+Category,Method,AUROC,TrainSeconds
+fruit_jelly,Mean normal image (32px),0.7175,21.23
+fruit_jelly,PCA 16 components (32px),0.7658333333333334,0.38
+vial,Mean normal image (32px),0.5216326530612244,11.66
+vial,PCA 16 components (32px),0.6941496598639456,0.31
+wallplugs,Mean normal image (32px),0.517962962962963,28.75
+wallplugs,PCA 16 components (32px),0.6257407407407407,0.31
